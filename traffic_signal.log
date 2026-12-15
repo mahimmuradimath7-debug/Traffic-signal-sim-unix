@@ -1,0 +1,253 @@
+===== session started 2026-12-15 12:46:43 =====
+[12:46:43] NORTH light (pid 3596) -> RED ready
+[12:46:43] SOUTH light (pid 3597) -> RED ready
+[12:46:43] EAST light (pid 3598) -> RED ready
+[12:46:43] Controller started (pid 3594)
+[12:46:43] PHASE: NS GREEN
+[12:46:43] NORTH light (pid 3596) -> GREEN
+[12:46:43] SOUTH light (pid 3597) -> GREEN
+[12:46:43] WEST light (pid 3599) -> RED ready
+[12:46:49] PHASE: NS YELLOW
+[12:46:49] NORTH light (pid 3596) -> YELLOW
+[12:46:49] SOUTH light (pid 3597) -> YELLOW
+[12:46:51] PHASE: ALL RED (clearance)
+[12:46:51] NORTH light (pid 3596) -> RED
+[12:46:51] SOUTH light (pid 3597) -> RED
+[12:46:52] PHASE: EW GREEN
+[12:46:52] EAST light (pid 3598) -> GREEN
+[12:46:52] WEST light (pid 3599) -> GREEN
+[12:46:58] PHASE: EW YELLOW
+[12:46:58] EAST light (pid 3598) -> YELLOW
+[12:46:58] WEST light (pid 3599) -> YELLOW
+[12:47:00] PHASE: ALL RED (clearance)
+[12:47:00] WEST light (pid 3599) -> RED
+[12:47:00] EAST light (pid 3598) -> RED
+[12:47:01] Cycle 1 complete
+[12:47:01] PHASE: NS GREEN
+[12:47:01] SOUTH light (pid 3597) -> GREEN
+[12:47:01] NORTH light (pid 3596) -> GREEN
+[12:47:07] PHASE: NS YELLOW
+[12:47:07] SOUTH light (pid 3597) -> YELLOW
+[12:47:07] NORTH light (pid 3596) -> YELLOW
+[12:47:09] PHASE: ALL RED (clearance)
+[12:47:09] SOUTH light (pid 3597) -> RED
+[12:47:09] NORTH light (pid 3596) -> RED
+[12:47:10] PHASE: EW GREEN
+[12:47:10] WEST light (pid 3599) -> GREEN
+[12:47:10] EAST light (pid 3598) -> GREEN
+[12:47:16] PHASE: EW YELLOW
+[12:47:16] WEST light (pid 3599) -> YELLOW
+[12:47:16] EAST light (pid 3598) -> YELLOW
+[12:47:18] PHASE: ALL RED (clearance)
+[12:47:18] EAST light (pid 3598) -> RED
+[12:47:18] WEST light (pid 3599) -> RED
+[12:47:19] Cycle 2 complete
+[12:47:19] PHASE: NS GREEN
+[12:47:19] NORTH light (pid 3596) -> GREEN
+[12:47:19] SOUTH light (pid 3597) -> GREEN
+[12:47:25] PHASE: NS YELLOW
+[12:47:25] NORTH light (pid 3596) -> YELLOW
+[12:47:25] SOUTH light (pid 3597) -> YELLOW
+[12:47:27] PHASE: ALL RED (clearance)
+[12:47:27] SOUTH light (pid 3597) -> RED
+[12:47:27] NORTH light (pid 3596) -> RED
+[12:47:28] PHASE: EW GREEN
+[12:47:28] WEST light (pid 3599) -> GREEN
+[12:47:28] EAST light (pid 3598) -> GREEN
+[12:47:34] PHASE: EW YELLOW
+[12:47:34] EAST light (pid 3598) -> YELLOW
+[12:47:34] WEST light (pid 3599) -> YELLOW
+[12:47:36] PHASE: ALL RED (clearance)
+[12:47:36] WEST light (pid 3599) -> RED
+[12:47:36] EAST light (pid 3598) -> RED
+[12:47:37] Cycle 3 complete
+[12:47:37] PHASE: NS GREEN
+[12:47:37] NORTH light (pid 3596) -> GREEN
+[12:47:37] SOUTH light (pid 3597) -> GREEN
+[12:47:43] PHASE: NS YELLOW
+[12:47:43] SOUTH light (pid 3597) -> YELLOW
+[12:47:43] NORTH light (pid 3596) -> YELLOW
+[12:47:45] PHASE: ALL RED (clearance)
+[12:47:45] NORTH light (pid 3596) -> RED
+[12:47:45] SOUTH light (pid 3597) -> RED
+[12:47:46] PHASE: EW GREEN
+[12:47:46] EAST light (pid 3598) -> GREEN
+[12:47:46] WEST light (pid 3599) -> GREEN
+[12:47:52] PHASE: EW YELLOW
+[12:47:52] WEST light (pid 3599) -> YELLOW
+[12:47:52] EAST light (pid 3598) -> YELLOW
+[12:47:54] PHASE: ALL RED (clearance)
+[12:47:54] WEST light (pid 3599) -> RED
+[12:47:54] EAST light (pid 3598) -> RED
+[12:47:55] Cycle 4 complete
+[12:47:55] PHASE: NS GREEN
+[12:47:55] NORTH light (pid 3596) -> GREEN
+[12:47:55] SOUTH light (pid 3597) -> GREEN
+[12:48:01] PHASE: NS YELLOW
+[12:48:01] SOUTH light (pid 3597) -> YELLOW
+[12:48:01] NORTH light (pid 3596) -> YELLOW
+[12:48:03] PHASE: ALL RED (clearance)
+[12:48:03] SOUTH light (pid 3597) -> RED
+[12:48:03] NORTH light (pid 3596) -> RED
+[12:48:04] PHASE: EW GREEN
+[12:48:04] WEST light (pid 3599) -> GREEN
+[12:48:04] EAST light (pid 3598) -> GREEN
+[12:48:10] PHASE: EW YELLOW
+[12:48:10] EAST light (pid 3598) -> YELLOW
+[12:48:10] WEST light (pid 3599) -> YELLOW
+[12:48:12] PHASE: ALL RED (clearance)
+[12:48:12] EAST light (pid 3598) -> RED
+[12:48:12] WEST light (pid 3599) -> RED
+[12:48:13] Cycle 5 complete
+[12:48:13] PHASE: NS GREEN
+[12:48:13] NORTH light (pid 3596) -> GREEN
+[12:48:13] SOUTH light (pid 3597) -> GREEN
+[12:48:19] PHASE: NS YELLOW
+[12:48:19] NORTH light (pid 3596) -> YELLOW
+[12:48:19] SOUTH light (pid 3597) -> YELLOW
+[12:48:21] PHASE: ALL RED (clearance)
+[12:48:21] SOUTH light (pid 3597) -> RED
+[12:48:21] NORTH light (pid 3596) -> RED
+[12:48:22] PHASE: EW GREEN
+[12:48:22] WEST light (pid 3599) -> GREEN
+[12:48:22] EAST light (pid 3598) -> GREEN
+[12:48:25] Shutting down: terminating child processes
+[12:48:25] NORTH (pid 3596) exited, status 0
+[12:48:25] SOUTH (pid 3597) exited, status 0
+[12:48:25] EAST (pid 3598) exited, status 0
+[12:48:25] WEST (pid 3599) exited, status 0
+===== session ended =====
+===== session started 2026-12-15 12:48:49 =====
+[12:48:49] NORTH light (pid 3743) -> RED ready
+[12:48:49] SOUTH light (pid 3744) -> RED ready
+[12:48:49] EAST light (pid 3745) -> RED ready
+[12:48:49] WEST light (pid 3746) -> RED ready
+[12:48:49] Controller started (pid 3741)
+[12:48:49] PHASE: NS GREEN
+[12:48:49] SOUTH light (pid 3744) -> GREEN
+[12:48:49] NORTH light (pid 3743) -> GREEN
+[12:48:56] PHASE: NS YELLOW
+[12:48:56] SOUTH light (pid 3744) -> YELLOW
+[12:48:56] NORTH light (pid 3743) -> YELLOW
+[12:48:58] PHASE: ALL RED (clearance)
+[12:48:58] SOUTH light (pid 3744) -> RED
+[12:48:58] NORTH light (pid 3743) -> RED
+[12:48:59] Pedestrian crossing: WALK for 5s
+[12:48:59] PHASE: PEDESTRIAN WALK
+[12:49:04] PHASE: EW GREEN
+[12:49:04] WEST light (pid 3746) -> GREEN
+[12:49:04] EAST light (pid 3745) -> GREEN
+[12:49:05] EMERGENCY vehicle: all RED for 5s
+[12:49:05] PHASE: EMERGENCY - ALL RED
+[12:49:05] EAST light (pid 3745) -> RED
+[12:49:05] WEST light (pid 3746) -> RED
+[12:49:10] Emergency over: resuming normal cycle
+[12:49:10] PHASE: EW GREEN
+[12:49:10] EAST light (pid 3745) -> GREEN
+[12:49:10] WEST light (pid 3746) -> GREEN
+[12:49:17] PHASE: EW YELLOW
+[12:49:17] WEST light (pid 3746) -> YELLOW
+[12:49:17] EAST light (pid 3745) -> YELLOW
+[12:49:19] PHASE: ALL RED (clearance)
+[12:49:19] EAST light (pid 3745) -> RED
+[12:49:19] WEST light (pid 3746) -> RED
+[12:49:20] Pedestrian crossing: WALK for 5s
+[12:49:20] PHASE: PEDESTRIAN WALK
+[12:49:25] Cycle 1 complete
+[12:49:25] PHASE: NS GREEN
+[12:49:25] NORTH light (pid 3743) -> GREEN
+[12:49:25] SOUTH light (pid 3744) -> GREEN
+[12:49:28] Shutting down: terminating child processes
+[12:49:28] NORTH (pid 3743) exited, status 0
+[12:49:28] SOUTH (pid 3744) exited, status 0
+[12:49:28] EAST (pid 3745) exited, status 0
+[12:49:28] WEST (pid 3746) exited, status 0
+[12:49:28] demo generator (pid 3747) killed by signal 15
+===== session ended =====
+===== session started 2026-12-15 12:49:47 =====
+[12:49:47] NORTH light (pid 3860) -> RED ready
+[12:49:47] SOUTH light (pid 3861) -> RED ready
+[12:49:47] EAST light (pid 3862) -> RED ready
+[12:49:47] Controller started (pid 3858)
+[12:49:47] PHASE: NS GREEN
+[12:49:47] NORTH light (pid 3860) -> GREEN
+[12:49:47] SOUTH light (pid 3861) -> GREEN
+[12:49:47] WEST light (pid 3863) -> RED ready
+[12:49:51] PHASE: NS YELLOW
+[12:49:51] NORTH light (pid 3860) -> YELLOW
+[12:49:51] SOUTH light (pid 3861) -> YELLOW
+[12:49:53] PHASE: ALL RED (clearance)
+[12:49:53] NORTH light (pid 3860) -> RED
+[12:49:53] SOUTH light (pid 3861) -> RED
+[12:49:54] PHASE: EW GREEN
+[12:49:54] EAST light (pid 3862) -> GREEN
+[12:49:54] WEST light (pid 3863) -> GREEN
+[12:49:58] PHASE: EW YELLOW
+[12:49:58] WEST light (pid 3863) -> YELLOW
+[12:49:58] EAST light (pid 3862) -> YELLOW
+[12:50:00] PHASE: ALL RED (clearance)
+[12:50:00] WEST light (pid 3863) -> RED
+[12:50:00] EAST light (pid 3862) -> RED
+[12:50:01] Cycle 1 complete
+[12:50:01] PHASE: NS GREEN
+[12:50:01] NORTH light (pid 3860) -> GREEN
+[12:50:01] SOUTH light (pid 3861) -> GREEN
+[12:50:05] PHASE: NS YELLOW
+[12:50:05] SOUTH light (pid 3861) -> YELLOW
+[12:50:05] NORTH light (pid 3860) -> YELLOW
+[12:50:06] Shutting down: terminating child processes
+[12:50:06] NORTH (pid 3860) exited, status 0
+[12:50:06] SOUTH (pid 3861) exited, status 0
+[12:50:06] EAST (pid 3862) exited, status 0
+[12:50:06] WEST (pid 3863) exited, status 0
+===== session ended =====
+===== session started 2026-12-15 12:51:23 =====
+[12:51:23] NORTH light (pid 4051) -> RED ready
+[12:51:23] SOUTH light (pid 4052) -> RED ready
+[12:51:23] EAST light (pid 4053) -> RED ready
+[12:51:23] Controller started (pid 4049)
+[12:51:23] PHASE: NS GREEN
+[12:51:23] SOUTH light (pid 4052) -> GREEN
+[12:51:23] NORTH light (pid 4051) -> GREEN
+[12:51:23] WEST light (pid 4054) -> RED ready
+[12:51:27] PHASE: NS YELLOW
+[12:51:27] SOUTH light (pid 4052) -> YELLOW
+[12:51:27] NORTH light (pid 4051) -> YELLOW
+[12:51:29] PHASE: ALL RED (clearance)
+[12:51:29] NORTH light (pid 4051) -> RED
+[12:51:29] SOUTH light (pid 4052) -> RED
+[12:51:30] PHASE: EW GREEN
+[12:51:30] EAST light (pid 4053) -> GREEN
+[12:51:30] WEST light (pid 4054) -> GREEN
+[12:51:34] PHASE: EW YELLOW
+[12:51:34] WEST light (pid 4054) -> YELLOW
+[12:51:34] EAST light (pid 4053) -> YELLOW
+[12:51:36] PHASE: ALL RED (clearance)
+[12:51:36] WEST light (pid 4054) -> RED
+[12:51:36] EAST light (pid 4053) -> RED
+[12:51:37] Cycle 1 complete
+[12:51:37] PHASE: NS GREEN
+[12:51:37] NORTH light (pid 4051) -> GREEN
+[12:51:37] SOUTH light (pid 4052) -> GREEN
+[12:51:41] PHASE: NS YELLOW
+[12:51:41] NORTH light (pid 4051) -> YELLOW
+[12:51:41] SOUTH light (pid 4052) -> YELLOW
+[12:51:43] PHASE: ALL RED (clearance)
+[12:51:43] SOUTH light (pid 4052) -> RED
+[12:51:43] NORTH light (pid 4051) -> RED
+[12:51:44] PHASE: EW GREEN
+[12:51:44] EAST light (pid 4053) -> GREEN
+[12:51:44] WEST light (pid 4054) -> GREEN
+[12:51:48] PHASE: EW YELLOW
+[12:51:48] EAST light (pid 4053) -> YELLOW
+[12:51:48] WEST light (pid 4054) -> YELLOW
+[12:51:51] PHASE: ALL RED (clearance)
+[12:51:51] WEST light (pid 4054) -> RED
+[12:51:51] EAST light (pid 4053) -> RED
+[12:51:52] Cycle 2 complete
+[12:51:52] Shutting down: terminating child processes
+[12:51:52] NORTH (pid 4051) exited, status 0
+[12:51:52] SOUTH (pid 4052) exited, status 0
+[12:51:52] EAST (pid 4053) exited, status 0
+[12:51:52] WEST (pid 4054) exited, status 0
+===== session ended =====
