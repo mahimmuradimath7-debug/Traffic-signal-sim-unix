@@ -20,6 +20,22 @@ make test                             # run the automated tests (about 1 minute)
 
 Stop with **Ctrl-C** (graceful shutdown: all child processes are terminated and reaped).
 
+## Screenshots
+
+### Live colour display (`./traffic_signal -d`)
+
+| North–South Green | North–South Yellow |
+| :---: | :---: |
+| ![Live ANSI display — NS Green](docs/screenshots/live-ns-green.png) | ![Live ANSI display — NS Yellow](docs/screenshots/live-ns-yellow.png) |
+
+| Pedestrian Crossing (`SIGUSR2`) | Emergency Override (`SIGUSR1`) |
+| :---: | :---: |
+| ![Live ANSI display — Pedestrian Walk](docs/screenshots/live-pedestrian-walk.png) | ![Live ANSI display — Emergency Override](docs/screenshots/live-emergency-override.png) |
+
+### Plain-text event log & shutdown summary (`-n`)
+
+![Plain-text event log and graceful shutdown summary](docs/screenshots/plain-mode-summary.png)
+
 ## Command-line options
 
 | Option | Meaning | Default |
@@ -113,5 +129,5 @@ Every call is checked; failures print `perror()` text and lead to a clean shutdo
 Makefile   README.md
 src/       C source code (comments in every file)
 tests/     run_tests.sh   (23 automated checks)
-docs/      TEAM_WORK_SPLIT.md, VIVA_QA.md, DEMO_SCRIPT.md
+docs/      TEAM_WORK_SPLIT.md, VIVA_QA.md, DEMO_SCRIPT.md, screenshots/
 ```
